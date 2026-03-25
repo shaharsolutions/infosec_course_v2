@@ -1,0 +1,25 @@
+[Export Log] Course ID: a0684072-66a4-4b0f-b00e-bc06cd9bb582
+[ERROR] Fail download logos/1774333631508_improve-it_logo-removebg-preview.png (from logos/1774333631508_improve-it_logo-removebg-preview.png): Object not found
+[ERROR] Fail download assets/new_scene_welcome.png (from assets/new_scene_welcome.png): Object not found
+[ERROR] Fail download audio/1774333967765_1-leda.wav (from audio/1774333967765_1-leda.wav): Object not found
+[ERROR] Fail download audio/1774334104779_3-leda.wav (from audio/1774334104779_3-leda.wav): Object not found
+[ERROR] Fail download assets/new_scene_explanation.png (from assets/new_scene_explanation.png): Object not found
+[ERROR] Fail download audio/1774338925760_4-leda.wav (from audio/1774338925760_4-leda.wav): Object not found
+[ERROR] Fail download audio/1774335209074_5-leda.wav (from audio/1774335209074_5-leda.wav): Object not found
+[ERROR] Fail download audio/1774333876449_6-leda.wav (from audio/1774333876449_6-leda.wav): Object not found
+[ERROR] Fail download audio/1774339069358_7-leda.wav (from audio/1774339069358_7-leda.wav): Object not found
+[ERROR] Fail download audio/1774339126535_8-leda.wav (from audio/1774339126535_8-leda.wav): Object not found
+[ERROR] Fail download audio/1774339233561_9-leda.wav (from audio/1774339233561_9-leda.wav): Object not found
+[ERROR] Fail download audio/1774339292291_10-leda.wav (from audio/1774339292291_10-leda.wav): Object not found
+[ERROR] Fail download assets/new_scene_question.png (from assets/new_scene_question.png): Object not found
+[ERROR] Fail download audio/1774333912943_13-leda.wav (from audio/1774333912943_13-leda.wav): Object not found
+[ERROR] Fail download audio/1774340100790_15-leda.wav (from audio/1774340100790_15-leda.wav): Object not found
+[ERROR] Fail download audio/1774340434807_16-leda.wav (from audio/1774340434807_16-leda.wav): Object not found
+[ERROR] Fail download audio/1774346486040_17-leda.wav (from audio/1774346486040_17-leda.wav): Object not found
+[ERROR] Fail download audio/1774346521436_18-leda.wav (from audio/1774346521436_18-leda.wav): Object not found
+[ERROR] Fail download audio/1774346541967_19-leda.wav (from audio/1774346541967_19-leda.wav): Object not found
+[ERROR] Fail download audio/1774346564574_20-leda.wav (from audio/1774346564574_20-leda.wav): Object not found
+[ERROR] Fail download audio/1774346583550_21-leda.wav (from audio/1774346583550_21-leda.wav): Object not found
+[ERROR] Fail download audio/1774346596862_22-leda.wav (from audio/1774346596862_22-leda.wav): Object not found
+[ERROR] Fail download audio/1774346608808_23-leda.wav (from audio/1774346608808_23-leda.wav): Object not found
+[ERROR] Fail download audio/1774346623901_24-leda.wav (from audio/1774346623901_24-leda.wav): Object not found
